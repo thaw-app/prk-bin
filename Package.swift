@@ -1,8 +1,8 @@
 // swift-tools-version: 6.4
 import PackageDescription
 
-let binaryVersion = "1.2.22"
-let binaryChecksum = "1a7041cd0b30ff59b57b9aae214eb8a62a0c12d8a52565558589fb8f26c4fcdb"
+let binaryVersion = "1.2.23"
+let binaryChecksum = "298799b1eb43494d1caaadaf24d82f76a7a26eb3826db5a1376490f179040511"
 
 let package = Package(
     name: "PlatformRuntimeKit",
